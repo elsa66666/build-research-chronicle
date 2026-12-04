@@ -1,0 +1,14 @@
+interface:
+  display_name: "\u7814\u7A76\u7F16\u5E74\u53F2\u751F\u6210"
+  short_description: "\u4ECE\u7814\u7A76\u52A8\u673A\u51FA\u53D1\uFF0C\u68C0\u7D22\
+    \u6587\u732E\u5E76\u6784\u5EFA\u6709\u6F14\u5316\u903B\u8F91\u7684\u9886\u57DF\
+    \u6280\u672F\u7F16\u5E74\u53F2"
+  default_prompt: Use $build-research-chronicle to map a research field into a literature
+    list, an evolution chronicle, and evidence-grounded future directions.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
